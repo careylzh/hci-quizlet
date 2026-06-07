@@ -1,0 +1,562 @@
+[
+  {
+    "id": "q001",
+    "prompt": "What is the central claim of Ishii and Ullmer's Tangible Bits?",
+    "choices": [
+      "Digital information should be coupled to physical objects, surfaces, and ambient media",
+      "Interfaces should always be optimized for keyboard-driven expert use",
+      "Human-computer interaction should avoid physical materials",
+      "Every interface should be implemented as a web browser"
+    ],
+    "answer": 0,
+    "explanation": "Tangible Bits argues for stronger coupling between bits and atoms: graspable objects, interactive surfaces, and ambient media become ways to access and manipulate digital information.",
+    "tags": ["tangible-bits", "materiality", "core-concepts"],
+    "source": "Ishii & Ullmer, Tangible Bits, CHI 1997"
+  },
+  {
+    "id": "q002",
+    "prompt": "Which trio best describes the design strands of Tangible Bits?",
+    "choices": [
+      "Hypertext, search, and recommendation",
+      "Interactive surfaces, graspable objects, and ambient media",
+      "Avatars, chat rooms, and virtual currencies",
+      "Menus, windows, and icons"
+    ],
+    "answer": 1,
+    "explanation": "The Tangible Bits program joins architectural or surface interfaces, physical handles for digital information, and ambient displays that support peripheral awareness.",
+    "tags": ["tangible-bits", "core-concepts"],
+    "source": "Ishii & Ullmer, Tangible Bits, CHI 1997"
+  },
+  {
+    "id": "q003",
+    "prompt": "What does Weiser mean when he says profound technologies disappear?",
+    "choices": [
+      "They become invisible by being hidden from society",
+      "They become so expensive that few people encounter them",
+      "They weave into everyday practice until they are useful without being conspicuous",
+      "They stop requiring any physical infrastructure"
+    ],
+    "answer": 2,
+    "explanation": "Ubiquitous computing imagines computation becoming ordinary infrastructure, embedded in everyday environments and practices rather than constantly demanding attention.",
+    "tags": ["ubicomp", "attention", "core-concepts"],
+    "source": "Weiser, The Computer for the 21st Century, 1991"
+  },
+  {
+    "id": "q004",
+    "prompt": "In Weiser's ubicomp vision, tabs, pads, and boards mainly illustrate what?",
+    "choices": [
+      "A single universal screen size",
+      "Scale-sensitive computational artifacts distributed across rooms and activities",
+      "A rejection of networked computing",
+      "A replacement for all paper documents"
+    ],
+    "answer": 1,
+    "explanation": "Tabs, pads, and boards show computation distributed at different physical scales, supporting different routines and social settings.",
+    "tags": ["ubicomp", "scale", "devices"],
+    "source": "Weiser, The Computer for the 21st Century, 1991"
+  },
+  {
+    "id": "q005",
+    "prompt": "What is the main design concern of calm technology?",
+    "choices": [
+      "Maximizing animation and visual salience",
+      "Moving information fluidly between the center and periphery of attention",
+      "Preventing technology from ever becoming noticeable",
+      "Making every action require explicit confirmation"
+    ],
+    "answer": 1,
+    "explanation": "Calm technology is about attention management: systems should inform without constantly interrupting, yet become salient when needed.",
+    "tags": ["calm-technology", "attention", "ambient"],
+    "source": "Weiser & Brown, Designing Calm Technology, 1995"
+  },
+  {
+    "id": "q006",
+    "prompt": "Why is the Dangling String a canonical calm technology example?",
+    "choices": [
+      "It visualizes network traffic through subtle motion and sound in the periphery",
+      "It forces users to read a detailed dashboard",
+      "It hides all system state from users",
+      "It converts every notification into a modal dialog"
+    ],
+    "answer": 0,
+    "explanation": "The Dangling String makes computational state perceptible through ambient physical behavior rather than a foreground display.",
+    "tags": ["calm-technology", "ambient", "examples"],
+    "source": "Weiser & Brown, Designing Calm Technology, 1995"
+  },
+  {
+    "id": "q007",
+    "prompt": "What was DigitalDesk's key contribution to HCI?",
+    "choices": [
+      "It demonstrated that paper should be discarded in favor of pure screens",
+      "It combined paper, projection, cameras, and computation into one desk workspace",
+      "It invented remote video conferencing",
+      "It showed that physical desks cannot support computation"
+    ],
+    "answer": 1,
+    "explanation": "DigitalDesk treated paper and desk work as valuable existing practices that computation could augment through projection and recognition.",
+    "tags": ["digitaldesk", "surface-computing", "paper"],
+    "source": "Wellner, Interacting with Paper on the DigitalDesk, 1993"
+  },
+  {
+    "id": "q008",
+    "prompt": "Which principle does DigitalDesk best demonstrate?",
+    "choices": [
+      "Replacing familiar practices is always better than augmenting them",
+      "Legacy materials can become part of computational interaction",
+      "Projection is useful only for entertainment",
+      "Document work should avoid pen and paper"
+    ],
+    "answer": 1,
+    "explanation": "DigitalDesk shows continuity between material routines and computation by preserving paper while adding digital capabilities.",
+    "tags": ["digitaldesk", "materiality", "paper"],
+    "source": "Wellner, Interacting with Paper on the DigitalDesk, 1993"
+  },
+  {
+    "id": "q009",
+    "prompt": "What is a key advantage of graspable user interfaces such as Bricks?",
+    "choices": [
+      "They make every operation pass through one generic pointer",
+      "They support space-multiplexed, two-handed, tactile control",
+      "They eliminate spatial memory from interaction",
+      "They require users to type commands for physical actions"
+    ],
+    "answer": 1,
+    "explanation": "Graspable UIs attach physical handles to digital objects or functions, enabling parallel, spatial, and kinesthetic interaction.",
+    "tags": ["graspable-ui", "tangible-bits", "input"],
+    "source": "Fitzmaurice, Ishii & Buxton, Bricks, CHI 1995"
+  },
+  {
+    "id": "q010",
+    "prompt": "What does space-multiplexing mean in graspable interfaces?",
+    "choices": [
+      "One physical controller controls many unrelated functions over time",
+      "Different physical objects can simultaneously represent or control different digital entities",
+      "The interface is only usable in outer space",
+      "All controls are hidden behind a menu hierarchy"
+    ],
+    "answer": 1,
+    "explanation": "Unlike a time-multiplexed mouse, multiple physical handles can maintain persistent spatial relationships to different digital objects.",
+    "tags": ["graspable-ui", "input", "core-concepts"],
+    "source": "Fitzmaurice, Ishii & Buxton, Bricks, CHI 1995"
+  },
+  {
+    "id": "q011",
+    "prompt": "What distinguishes augmented reality from many tangible interface examples?",
+    "choices": [
+      "AR often overlays digital information visually onto the physical world",
+      "AR always rejects contextual information",
+      "AR requires no registration between virtual and physical objects",
+      "AR is only concerned with physical handles"
+    ],
+    "answer": 0,
+    "explanation": "AR bridges physical and digital worlds through registered visual or perceptual overlays, while tangible interfaces often emphasize material manipulation.",
+    "tags": ["augmented-reality", "perception", "comparison"],
+    "source": "Feiner, MacIntyre & Seligmann, Knowledge-based Augmented Reality, 1993"
+  },
+  {
+    "id": "q012",
+    "prompt": "In knowledge-based augmented reality, why does context matter?",
+    "choices": [
+      "The system must decide which annotations are relevant to the current task and situation",
+      "The system should show every possible label at once",
+      "The system should ignore the physical environment",
+      "The user should manually draw all annotations"
+    ],
+    "answer": 0,
+    "explanation": "A knowledge-based AR system needs task and environmental context to select meaningful guidance rather than cluttering perception.",
+    "tags": ["augmented-reality", "context-aware", "attention"],
+    "source": "Feiner, MacIntyre & Seligmann, Knowledge-based Augmented Reality, 1993"
+  },
+  {
+    "id": "q013",
+    "prompt": "What is the central idea of context-aware computing?",
+    "choices": [
+      "Systems adapt behavior based on location, nearby people or objects, devices, and changing situations",
+      "Systems must behave identically in every setting",
+      "Users must type all context manually before interacting",
+      "Context should never influence interface behavior"
+    ],
+    "answer": 0,
+    "explanation": "Context-aware computing treats aspects of the situation as computational input for adaptation and service discovery.",
+    "tags": ["context-aware", "ubicomp", "core-concepts"],
+    "source": "Schilit, Adams & Want, Context-Aware Computing Applications, 1994"
+  },
+  {
+    "id": "q014",
+    "prompt": "What is a recurring risk in context-aware computing?",
+    "choices": [
+      "Making models of context too brittle or reductive for messy social activity",
+      "Giving users too much paper",
+      "Using physical space in any interface",
+      "Providing any adaptive behavior"
+    ],
+    "answer": 0,
+    "explanation": "Context is socially and practically complex; reducing it to simple variables can lead to inappropriate or opaque system behavior.",
+    "tags": ["context-aware", "critique", "social"],
+    "source": "Schilit, Adams & Want, Context-Aware Computing Applications, 1994"
+  },
+  {
+    "id": "q015",
+    "prompt": "What makes media spaces important for CSCW and HCI?",
+    "choices": [
+      "They reduce collaboration to scheduled formal meetings",
+      "They support persistent social presence, informal awareness, and opportunistic interaction across distance",
+      "They prove video is useful only for lectures",
+      "They remove privacy concerns from remote work"
+    ],
+    "answer": 1,
+    "explanation": "Media spaces frame being together as an interactional resource, including background awareness and informal encounters.",
+    "tags": ["media-spaces", "cscw", "social"],
+    "source": "Bly, Harrison & Irwin, Media Spaces, 1993"
+  },
+  {
+    "id": "q016",
+    "prompt": "Which issue did media spaces make especially visible?",
+    "choices": [
+      "Privacy, control, and etiquette are core design questions",
+      "Remote collaboration has no social norms",
+      "Audio and video remove all ambiguity from communication",
+      "Only foreground task completion matters"
+    ],
+    "answer": 0,
+    "explanation": "Always-on links create value through awareness but also raise questions about visibility, consent, interruption, and social control.",
+    "tags": ["media-spaces", "privacy", "social"],
+    "source": "Bly, Harrison & Irwin, Media Spaces, 1993"
+  },
+  {
+    "id": "q017",
+    "prompt": "What is the main premise of reactive environments?",
+    "choices": [
+      "Rooms and architectural settings can sense activity and respond through media or computation",
+      "Computers should be isolated from physical rooms",
+      "Architecture is irrelevant to interaction design",
+      "Only handheld devices can be interactive"
+    ],
+    "answer": 0,
+    "explanation": "Reactive environments treat rooms as active participants in interaction, not passive containers for devices.",
+    "tags": ["reactive-environments", "ubicomp", "architecture"],
+    "source": "Buxton, Living in Augmented Reality, 1997"
+  },
+  {
+    "id": "q018",
+    "prompt": "How do reactive environments relate to Tangible Bits?",
+    "choices": [
+      "Both ask how architectural spaces and ambient media can become computational interfaces",
+      "They are unrelated because one is about buildings and the other is only about mice",
+      "Reactive environments reject sensing",
+      "Tangible Bits forbids environmental interaction"
+    ],
+    "answer": 0,
+    "explanation": "Both traditions move HCI into rooms, surfaces, and ambient feedback rather than confining interaction to desktop screens.",
+    "tags": ["reactive-environments", "tangible-bits", "comparison"],
+    "source": "Buxton, Living in Augmented Reality, 1997; Ishii & Ullmer, 1997"
+  },
+  {
+    "id": "q019",
+    "prompt": "What does slow technology challenge?",
+    "choices": [
+      "The assumption that better technology always means faster and more efficient task completion",
+      "The possibility of reflective design",
+      "The value of long-term relations with artifacts",
+      "The idea that technology can have an aesthetic presence"
+    ],
+    "answer": 0,
+    "explanation": "Slow technology argues that duration, reflection, ambiguity, and meaningful pause can be legitimate design goals.",
+    "tags": ["slow-technology", "temporality", "critique"],
+    "source": "Hallnas & Redstrom, Slow Technology, 2001"
+  },
+  {
+    "id": "q020",
+    "prompt": "Why is slow technology relevant to ubiquitous computing?",
+    "choices": [
+      "Pervasive technology is lived with over time, so tempo and meaning matter",
+      "Ubiquitous computing only happens during short lab tasks",
+      "Slow technology removes technology from everyday life",
+      "It focuses only on processor speed"
+    ],
+    "answer": 0,
+    "explanation": "When computation enters everyday environments, designers must consider long-term experience, not only immediate task efficiency.",
+    "tags": ["slow-technology", "ubicomp", "temporality"],
+    "source": "Hallnas & Redstrom, Slow Technology, 2001"
+  },
+  {
+    "id": "q021",
+    "prompt": "What does embodied interaction emphasize?",
+    "choices": [
+      "Meaning emerges through bodily, social, and situated practical engagement",
+      "Interaction is only information transfer between minds and screens",
+      "Physical setting is secondary to abstract commands",
+      "Users should avoid relying on skill and habit"
+    ],
+    "answer": 0,
+    "explanation": "Embodied interaction grounds HCI in action, practice, place, body, and social interpretation rather than purely internal cognition.",
+    "tags": ["embodied-interaction", "theory", "social"],
+    "source": "Dourish, Where the Action Is, 2001"
+  },
+  {
+    "id": "q022",
+    "prompt": "How does embodied interaction help explain Tangible Bits?",
+    "choices": [
+      "It explains why material form and situated manipulation can be meaningful, not merely decorative",
+      "It proves tangible interfaces are only aesthetic objects",
+      "It removes social practice from interface design",
+      "It says bodily skill is irrelevant to interaction"
+    ],
+    "answer": 0,
+    "explanation": "Tangible systems work partly because people make sense through skilled physical action in situated environments.",
+    "tags": ["embodied-interaction", "tangible-bits", "theory"],
+    "source": "Dourish, Where the Action Is, 2001; Ishii & Ullmer, 1997"
+  },
+  {
+    "id": "q023",
+    "prompt": "What is the strongest summary of wearable computing in this reading set?",
+    "choices": [
+      "Computation becomes body-worn, continuous, and tied to the user's first-person context",
+      "Computation must remain fixed to desks",
+      "Wearables are unrelated to perception or memory",
+      "Wearables eliminate social and power questions"
+    ],
+    "answer": 0,
+    "explanation": "Wearable computing shifts interaction onto the body and into ongoing activity, raising questions about sensing, augmentation, and control.",
+    "tags": ["wearable-computing", "embodiment", "perception"],
+    "source": "Mann, Smart Clothing and WearCam, 1997"
+  },
+  {
+    "id": "q024",
+    "prompt": "How do wearables complement Tangible Bits?",
+    "choices": [
+      "Wearables augment the user's embodied perspective, while Tangible Bits often augments rooms and artifacts",
+      "Wearables make physical context irrelevant",
+      "Tangible Bits is only about clothing",
+      "They are identical approaches with no useful distinction"
+    ],
+    "answer": 0,
+    "explanation": "The two approaches share embodied and physical concerns but locate computation differently: on the body versus in objects, surfaces, and spaces.",
+    "tags": ["wearable-computing", "tangible-bits", "comparison"],
+    "source": "Mann, 1997; Ishii & Ullmer, 1997"
+  },
+  {
+    "id": "q025",
+    "prompt": "Which statement best captures the broader shift across these HCI paradigms?",
+    "choices": [
+      "Interaction moves beyond the desktop into objects, bodies, paper, rooms, social spaces, and everyday routines",
+      "HCI narrows to visual desktop software",
+      "Physical context becomes less important over time",
+      "All systems converge on one input device"
+    ],
+    "answer": 0,
+    "explanation": "The shared movement is away from desktop-only interaction toward situated, material, social, ambient, and embodied computing.",
+    "tags": ["synthesis", "core-concepts", "comparison"],
+    "source": "HCI_TANGIBLE_BITS_PARADIGMS_NOTES.md"
+  },
+  {
+    "id": "q026",
+    "prompt": "Which pairing is most accurate?",
+    "choices": [
+      "Calm technology: attention and periphery; slow technology: reflection and duration",
+      "Calm technology: only speed; slow technology: only visual overlays",
+      "Calm technology: replacing paper; slow technology: remote video",
+      "Calm technology: body-worn cameras; slow technology: context variables"
+    ],
+    "answer": 0,
+    "explanation": "Calm technology focuses on attention movement, while slow technology focuses on reflective temporality and meaningful long-term presence.",
+    "tags": ["calm-technology", "slow-technology", "comparison"],
+    "source": "Weiser & Brown, 1995; Hallnas & Redstrom, 2001"
+  },
+  {
+    "id": "q027",
+    "prompt": "Which pair best represents material interaction foundations for Tangible Bits?",
+    "choices": [
+      "DigitalDesk and Bricks",
+      "CAPTCHA and blockchain",
+      "Email headers and file compression",
+      "SQL joins and packet routing"
+    ],
+    "answer": 0,
+    "explanation": "DigitalDesk contributes hybrid paper/surface interaction; Bricks contributes graspable handles for digital objects.",
+    "tags": ["tangible-bits", "digitaldesk", "graspable-ui", "comparison"],
+    "source": "Wellner, 1993; Fitzmaurice, Ishii & Buxton, 1995"
+  },
+  {
+    "id": "q028",
+    "prompt": "Which question would a context-aware system most naturally ask?",
+    "choices": [
+      "Where is the user, what devices or people are nearby, and what activity is unfolding?",
+      "How can every user be forced into the same workflow?",
+      "How can the interface ignore location?",
+      "How can all adaptation be removed?"
+    ],
+    "answer": 0,
+    "explanation": "Context-aware systems use situation information such as location, nearby entities, available devices, and activity to adapt behavior.",
+    "tags": ["context-aware", "ubicomp"],
+    "source": "Schilit, Adams & Want, 1994"
+  },
+  {
+    "id": "q029",
+    "prompt": "Which design risk is shared by AR and calm technology?",
+    "choices": [
+      "Information can overload attention if it is not presented with restraint and relevance",
+      "Physical context is never relevant",
+      "Users cannot perceive subtle cues",
+      "Digital information should always be hidden"
+    ],
+    "answer": 0,
+    "explanation": "Both AR overlays and ambient cues must manage attention carefully; too much information can become distracting or illegible.",
+    "tags": ["augmented-reality", "calm-technology", "attention"],
+    "source": "Feiner et al., 1993; Weiser & Brown, 1995"
+  },
+  {
+    "id": "q030",
+    "prompt": "What is meant by ambient media in Tangible Bits?",
+    "choices": [
+      "Background physical phenomena such as light, sound, airflow, or movement carrying digital information",
+      "A conventional spreadsheet shown on a monitor",
+      "An interface that refuses to show system state",
+      "A software-only command line parser"
+    ],
+    "answer": 0,
+    "explanation": "Ambient media use peripheral physical cues to make digital information available without requiring constant foreground attention.",
+    "tags": ["tangible-bits", "ambient", "calm-technology"],
+    "source": "Ishii & Ullmer, 1997; Weiser & Brown, 1995"
+  },
+  {
+    "id": "q031",
+    "prompt": "Which statement best distinguishes task efficiency from reflective design?",
+    "choices": [
+      "Efficiency optimizes completion speed; reflective design may intentionally support pause, ambiguity, and long-term meaning",
+      "Reflective design means making systems unusable",
+      "Efficiency and reflection are always the same goal",
+      "Reflective systems cannot be computational"
+    ],
+    "answer": 0,
+    "explanation": "Slow technology expands the design vocabulary beyond speed and productivity without rejecting usefulness altogether.",
+    "tags": ["slow-technology", "design-values"],
+    "source": "Hallnas & Redstrom, 2001"
+  },
+  {
+    "id": "q032",
+    "prompt": "What does 'the room becomes an interface' most directly point to?",
+    "choices": [
+      "Reactive environments and architectural-scale interaction",
+      "Batch processing",
+      "Plain text formatting",
+      "Single-user spreadsheet formulas"
+    ],
+    "answer": 0,
+    "explanation": "Reactive environments and Tangible Bits both explore walls, rooms, surfaces, and ambient architectural media as interaction sites.",
+    "tags": ["reactive-environments", "architecture", "tangible-bits"],
+    "source": "Buxton, 1997; Ishii & Ullmer, 1997"
+  },
+  {
+    "id": "q033",
+    "prompt": "What does HCI gain by taking paper seriously in DigitalDesk?",
+    "choices": [
+      "Recognition that durable, familiar materials can carry social and practical value worth augmenting",
+      "Proof that analog materials are always obsolete",
+      "A reason to remove handwriting from work",
+      "Evidence that only screens have high resolution"
+    ],
+    "answer": 0,
+    "explanation": "DigitalDesk respects paper's affordances and extends them, showing that computation can join existing work practices.",
+    "tags": ["digitaldesk", "paper", "materiality"],
+    "source": "Wellner, 1993"
+  },
+  {
+    "id": "q034",
+    "prompt": "Which concept most directly treats 'being together' as a design resource?",
+    "choices": [
+      "Media spaces",
+      "File compression",
+      "Graspable bricks",
+      "Slow typography"
+    ],
+    "answer": 0,
+    "explanation": "Media spaces support presence, awareness, informal encounters, and collaborative social context across distance.",
+    "tags": ["media-spaces", "cscw", "social"],
+    "source": "Bly, Harrison & Irwin, 1993"
+  },
+  {
+    "id": "q035",
+    "prompt": "What is a good exam-level contrast between GUIs and Tangible Bits?",
+    "choices": [
+      "GUIs often keep bits on screens; Tangible Bits binds digital information to physical form, space, and ambient cues",
+      "GUIs are physical and Tangible Bits is purely abstract",
+      "GUIs reject visual representation",
+      "Tangible Bits eliminates interaction"
+    ],
+    "answer": 0,
+    "explanation": "Tangible Bits critiques screen-bound 'painted bits' by exploiting physical skills, spatial memory, and peripheral awareness.",
+    "tags": ["tangible-bits", "comparison", "core-concepts"],
+    "source": "Ishii & Ullmer, 1997"
+  },
+  {
+    "id": "q036",
+    "prompt": "Which topic cluster best describes these readings as a study set?",
+    "choices": [
+      "Foundational HCI work on ubiquitous, tangible, embodied, social, ambient, and reflective interaction",
+      "Only database indexing algorithms",
+      "Only modern smartphone app store policy",
+      "Only visual branding and marketing"
+    ],
+    "answer": 0,
+    "explanation": "The readings are tied by a shared expansion of HCI beyond desktop interaction into situated human practices and environments.",
+    "tags": ["synthesis", "core-concepts"],
+    "source": "HCI_TANGIBLE_BITS_PARADIGMS_NOTES.md"
+  },
+  {
+    "id": "q037",
+    "prompt": "Why is privacy a fundamental issue in ubicomp and media spaces?",
+    "choices": [
+      "Pervasive sensing and persistent visibility can expose people, activity, and social presence",
+      "Privacy only matters in printed books",
+      "Ubiquitous systems never collect contextual information",
+      "Media spaces cannot transmit personal information"
+    ],
+    "answer": 0,
+    "explanation": "When computation is embedded in environments or always-on communication spaces, visibility and control become design and governance problems.",
+    "tags": ["ubicomp", "media-spaces", "privacy"],
+    "source": "Weiser, 1991; Bly, Harrison & Irwin, 1993"
+  },
+  {
+    "id": "q038",
+    "prompt": "What does 'situated action' push HCI designers to consider?",
+    "choices": [
+      "How meaning and action unfold in real contexts rather than only in abstract plans",
+      "How to remove users from environments",
+      "How to reduce interaction to syntax alone",
+      "How to avoid social practice"
+    ],
+    "answer": 0,
+    "explanation": "Embodied and situated views emphasize that action is shaped by place, materials, norms, available resources, and ongoing interpretation.",
+    "tags": ["embodied-interaction", "situated-action", "theory"],
+    "source": "Dourish, 2001"
+  },
+  {
+    "id": "q039",
+    "prompt": "Which design move best fits calm technology?",
+    "choices": [
+      "A subtle peripheral cue that becomes more noticeable only when action is needed",
+      "A notification that blocks all work every few seconds",
+      "A dashboard that requires constant monitoring for minor state changes",
+      "A system with no legible feedback"
+    ],
+    "answer": 0,
+    "explanation": "Calm technology supports awareness without constant interruption while still allowing information to move into focus when relevant.",
+    "tags": ["calm-technology", "attention", "design-values"],
+    "source": "Weiser & Brown, 1995"
+  },
+  {
+    "id": "q040",
+    "prompt": "If you had to summarize the field-shaping lesson of Tangible Bits, which is strongest?",
+    "choices": [
+      "HCI should treat material, body, room, and attention as central design materials",
+      "HCI should focus only on faster mouse pointing",
+      "Computers should avoid everyday environments",
+      "Interfaces should never use physical feedback"
+    ],
+    "answer": 0,
+    "explanation": "Tangible Bits broadens HCI from display and pointer design toward material coupling, embodied manipulation, ambient awareness, and architectural interfaces.",
+    "tags": ["tangible-bits", "synthesis", "core-concepts"],
+    "source": "Ishii & Ullmer, 1997"
+  }
+]

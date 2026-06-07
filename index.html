@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>How well do you know the fundamentals of HCI?</title>
+    <meta
+      name="description"
+      content="A short multiple-choice quiz for foundational human-computer interaction concepts."
+    >
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="quiz-panel" aria-labelledby="quiz-title">
+        <div class="masthead">
+          <div>
+            <p class="eyebrow">HCI fundamentals quiz</p>
+            <h1 id="quiz-title">How well do you know the fundamentals of HCI?</h1>
+          </div>
+          <div class="score-chip" aria-live="polite">
+            <span id="score">0</span>/<span id="answered">0</span>
+          </div>
+        </div>
+
+        <div class="toolbar" aria-label="Quiz controls">
+          <label class="control">
+            Topic
+            <select id="tag-filter">
+              <option value="">All topics</option>
+            </select>
+          </label>
+          <label class="control">
+            Questions
+            <select id="question-limit">
+              <option value="10">10</option>
+              <option value="15">15</option>
+              <option value="20">20</option>
+              <option value="40">All</option>
+            </select>
+          </label>
+          <button id="restart" type="button">Restart</button>
+        </div>
+
+        <div class="progress-track" aria-hidden="true">
+          <div id="progress-bar"></div>
+        </div>
+
+        <section id="loading" class="status-block">Loading questions...</section>
+
+        <section id="quiz" class="question-block" hidden>
+          <div class="question-meta">
+            <span id="question-count"></span>
+            <span id="question-tags"></span>
+          </div>
+          <h2 id="question-text"></h2>
+          <div id="choices" class="choice-grid"></div>
+          <div id="feedback" class="feedback" hidden></div>
+          <div class="actions">
+            <button id="next" type="button" hidden>Next</button>
+          </div>
+        </section>
+
+        <section id="results" class="results-block" hidden>
+          <p class="eyebrow">Finished</p>
+          <h2 id="result-title"></h2>
+          <p id="result-copy"></p>
+          <a id="intro-link" class="primary-link" href="https://introductiontohci.org/" rel="noopener noreferrer">
+            Keep learning at introductiontohci.org
+          </a>
+          <button id="try-again" type="button">Try another round</button>
+        </section>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
